@@ -1,0 +1,156 @@
+{
+  "brand": "House of Jewels",
+  "brand_parent": "Ratna Sadan",
+  "nav": {
+    "rings": "Rings",
+    "bitcoin_pendant": "Bitcoin Pendant",
+    "story": "Atelier",
+    "journal": "Journal",
+    "tenets": "Tenets",
+    "account": "Account",
+    "cart": "Bag",
+    "menu": "Menu",
+    "close": "Close"
+  },
+  "locale_switch": {
+    "label": "हिन्दी",
+    "aria": "Switch to Hindi / Ratna Sadan"
+  },
+  "hero": {
+    "eyebrow": "Crafted in the Jaipur atelier",
+    "headline": "Heritage cut for the modern hand.",
+    "sub": "Singular pieces in rainbow sapphire, recycled gold and 22-karat heirloom settings.",
+    "cta_primary": "Shop the Collection",
+    "cta_secondary": "Read the Story"
+  },
+  "trust": [
+    "Small-batch in Jaipur",
+    "Recycled 18-karat gold",
+    "Lifetime restringing & polish",
+    "Free insured shipping over $500"
+  ],
+  "collections": {
+    "section_title": "The current collection",
+    "section_sub": "Two opening chapters. More to come.",
+    "rings": {
+      "name": "Ring Collection",
+      "tagline": "Rainbow sapphires set in recycled 18K.",
+      "tenets": "Pride · Plumage · Dawn",
+      "cta": "Browse Rings",
+      "price_label": "$1,800 — $4,200"
+    },
+    "bitcoin_pendant": {
+      "name": "Bitcoin Pendant",
+      "tagline": "An heirloom for the digital era.",
+      "tenets": "Watchfulness · Keeping",
+      "cta": "View Pendant",
+      "price_label": "$2,400"
+    }
+  },
+  "journal_tease": {
+    "eyebrow": "Atelier Journal",
+    "title": "What we make and why.",
+    "sub": "Notes from the workshop. Read while you wait for your piece to leave the bench.",
+    "entries": [
+      {
+        "slug": "peacock-as-motif",
+        "title": "The peacock as Indian craft motif",
+        "tenet": "Plumage",
+        "excerpt": "Why a thousand years of metalwork keeps returning to the same bird."
+      },
+      {
+        "slug": "rainbow-sapphires",
+        "title": "Why rainbow sapphires",
+        "tenet": "Plumage",
+        "excerpt": "The case for one colour per stone, six stones per ring."
+      },
+      {
+        "slug": "recycled-gold",
+        "title": "Recycled 18-karat gold, from refinery to ring",
+        "tenet": "Resonance",
+        "excerpt": "What gold remembers when it is melted twice."
+      }
+    ],
+    "cta": "Read the journal"
+  },
+  "tenet_tease": {
+    "eyebrow": "Browse by",
+    "title": "Seven ways to wear a peacock.",
+    "sub": "Every piece carries a tenet. Use them to find the one that is yours.",
+    "tenets": [
+      { "slug": "pride", "name": "Pride", "blurb": "The fanned tail. The piece that says look closely." },
+      { "slug": "plumage", "name": "Plumage", "blurb": "Colour and craft. Polychromatic stonework." },
+      { "slug": "watchfulness", "name": "Watchfulness", "blurb": "The eye as guardian. Pieces that protect." },
+      { "slug": "monsoon", "name": "Monsoon", "blurb": "Saturation. Editorial drops with full range." },
+      { "slug": "dawn", "name": "Dawn", "blurb": "First light. The everyday piece worn without thinking." },
+      { "slug": "resonance", "name": "Resonance", "blurb": "The hum of generations. Heritage commissions." },
+      { "slug": "keeping", "name": "Keeping", "blurb": "What is held in trust. Custody pieces." }
+    ]
+  },
+  "story": {
+    "eyebrow": "Atelier",
+    "title": "A quiet house, a careful hand.",
+    "body": "Every piece is finished by name in our Jaipur workshop. We do small runs, slow runs, and the kind of mistakes that you can only afford to make when nobody is watching the clock.",
+    "cta": "Read more"
+  },
+  "press": {
+    "label": "Featured in",
+    "logos": ["Vogue India [placeholder]", "Architectural Digest [placeholder]", "Conde Nast Traveller [placeholder]"]
+  },
+  "care": {
+    "title": "Wear it. Bring it back when it's tired.",
+    "body": "Every piece is covered by lifetime restringing and polish. Send it back and it leaves the bench new again.",
+    "cta": "Care promise"
+  },
+  "footer": {
+    "newsletter_label": "Letters from the bench",
+    "newsletter_placeholder": "you@example.com",
+    "newsletter_cta": "Join",
+    "newsletter_success": "Filed. The next letter goes out at the new moon.",
+    "newsletter_error": "Something went wrong. Try again in a moment.",
+    "parent_credit": "House of Jewels is a label of the Ratna Sadan atelier in Jaipur.",
+    "copyright": "© Ratna Sadan. All rights reserved.",
+    "columns": {
+      "shop": {
+        "title": "Shop",
+        "links": [
+          { "label": "Ring Collection", "href": "/en/collections/rings" },
+          { "label": "Bitcoin Pendant", "href": "/en/collections/bitcoin-pendant" },
+          { "label": "Browse by Tenet", "href": "/en/tenets" }
+        ]
+      },
+      "atelier": {
+        "title": "Atelier",
+        "links": [
+          { "label": "Our Story", "href": "/en/story" },
+          { "label": "Atelier Journal", "href": "/en/journal" },
+          { "label": "The Seven Tenets", "href": "/en/tenets" }
+        ]
+      },
+      "care": {
+        "title": "Care & Trust",
+        "links": [
+          { "label": "Lifetime Care", "href": "/en/care" },
+          { "label": "Recycled Gold Sourcing", "href": "/en/journal/recycled-gold" },
+          { "label": "Shipping & Returns", "href": "/en/shipping" }
+        ]
+      },
+      "contact": {
+        "title": "Contact",
+        "links": [
+          { "label": "Instagram [placeholder]", "href": "https://instagram.com" },
+          { "label": "Email the atelier", "href": "mailto:hello@houseofjewels.com" }
+        ]
+      }
+    }
+  },
+  "page_stub": {
+    "tag": "Coming soon",
+    "back": "Back to home"
+  },
+  "not_found": {
+    "title": "This piece is not on the bench.",
+    "body": "The page you were looking for is either still being made or has moved.",
+    "cta": "Return to the house"
+  }
+}
